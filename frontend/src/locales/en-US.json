@@ -1,0 +1,11 @@
+{
+  "app": {
+    "title": "PDF Bank Statement Converter",
+    "upload": "Upload PDF",
+    "converting": "Converting...",
+    "download": "Download Excel",
+    "dragDrop": "Drag & drop PDF here, or click to select",
+    "language": "Language",
+    "noDataFound": "No transaction data found in PDF"
+  }
+}

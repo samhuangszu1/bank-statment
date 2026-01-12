@@ -1,0 +1,11 @@
+{
+  "app": {
+    "title": "PDF 银行流水转换器",
+    "upload": "上传 PDF",
+    "converting": "转换中...",
+    "download": "下载 Excel",
+    "dragDrop": "拖拽 PDF 到此处，或点击选择",
+    "language": "语言",
+    "noDataFound": "PDF 中未找到交易数据"
+  }
+}
