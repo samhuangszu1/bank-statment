@@ -1,4 +1,3 @@
-import './polyfill'
 import { Hono } from 'hono'
 import { cors } from 'hono/cors'
 import convert from './routes/convert-route'
